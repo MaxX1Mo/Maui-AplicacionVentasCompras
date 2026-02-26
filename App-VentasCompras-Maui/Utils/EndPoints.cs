@@ -2,8 +2,8 @@
 {
     public static class EndPoints
     {
-        public const string URLApi = "https://kprt1hx8-5248.brs.devtunnels.ms/api/";
-
+        //public const string URLApi = "https://kprt1hx8-5248.brs.devtunnels.ms/api/";
+        public const string URLApi = "http://apiappvyc.somee.com/api/";
 
         // controller LOGIN \\
         public const string Login = "Login/acceso"; // email y password
